@@ -72,86 +72,6 @@
       "transform": "EXIF removed; privacy crop; documented screen/label blur where applicable; max 2400x1800 JPEG"
     },
     {
-      "source_name": "1786530040465.jpg",
-      "source_sha256": "fb24a9ab95133fc41498d744d4fd7fd2bde323a03c1bde0f81cd6cf7200909be",
-      "public_path": "assets/media/event/hackathon-workbench-night.jpg",
-      "public_sha256": "d1531bad794853a4d339afe788098245432cd3eda2626db2d42f182fd9a82492",
-      "bytes": 377837,
-      "caption": "Night-time development at AdventureX.",
-      "rights_basis": "RootScope team archive; public release directed by the project owner on 2026-08-12; likeness and trademark rights do not imply endorsement",
-      "transform": "EXIF removed; privacy crop; documented screen/label blur where applicable; max 2400x1800 JPEG"
-    },
-    {
-      "source_name": "1786530040478.jpg",
-      "source_sha256": "dca0ebee3062f29401ed683d0d86a165b1f3d1718ce93523d1433e1e8b868ded",
-      "public_path": "assets/media/event/adventurex-venue-entrance.jpg",
-      "public_sha256": "e8d5df87d92f213b7e2e86c73cc74d93446126231bdd8c2388cb2bdfd42a4ebf",
-      "bytes": 973565,
-      "caption": "AdventureX venue entrance.",
-      "rights_basis": "RootScope team archive; public release directed by the project owner on 2026-08-12; likeness and trademark rights do not imply endorsement",
-      "transform": "EXIF removed; privacy crop; documented screen/label blur where applicable; max 2400x1800 JPEG"
-    },
-    {
-      "source_name": "1786530040496.jpg",
-      "source_sha256": "952dd9dbc4d361d458aac17fb2033b96817be67a448a21423ad1201d0c9898cb",
-      "public_path": "assets/media/event/adventurex-campus-banners.jpg",
-      "public_sha256": "41c3c401e2f520e1b51c2e79615fe1e427c8724820fe63d32433af9fe4019056",
-      "bytes": 1108860,
-      "caption": "AdventureX 2026 event banners.",
-      "rights_basis": "RootScope team archive; public release directed by the project owner on 2026-08-12; likeness and trademark rights do not imply endorsement",
-      "transform": "EXIF removed; privacy crop; documented screen/label blur where applicable; max 2400x1800 JPEG"
-    },
-    {
-      "source_name": "1786530040522.jpg",
-      "source_sha256": "f9d66dd545e54f7ba04a5ae5c6dbd43874e43082b56e954f66c1576060a4e5e4",
-      "public_path": "assets/media/event/team-building-at-hackathon.jpg",
-      "public_sha256": "9d7f2666fa33f518ef52ddeb04dca25d49b0fccdcba7636fc5c024ebc4f43777",
-      "bytes": 420400,
-      "caption": "RootScope team building the system during the hackathon.",
-      "rights_basis": "RootScope team archive; public release directed by the project owner on 2026-08-12; likeness and trademark rights do not imply endorsement",
-      "transform": "EXIF removed; privacy crop; documented screen/label blur where applicable; max 2400x1800 JPEG"
-    },
-    {
-      "source_name": "1786530040395.jpg",
-      "source_sha256": "6d0fed78bfcb52e03eb38a2003c967fb3afd162f8277606e8f6701d1dcbc091d",
-      "public_path": "assets/media/award/award-stage.jpg",
-      "public_sha256": "7c6154faf31b7dcfd077807d03de08587ba0307fda60290f31feae4303203410",
-      "bytes": 420100,
-      "caption": "D-Robotics Give AI a Body track award ceremony; context image only.",
-      "rights_basis": "RootScope team archive; public release directed by the project owner on 2026-08-12; likeness and trademark rights do not imply endorsement",
-      "transform": "EXIF removed; privacy crop; documented screen/label blur where applicable; max 2400x1800 JPEG"
-    },
-    {
-      "source_name": "1786530040428.jpg",
-      "source_sha256": "35f4a5c418feb56c752509b4146c023bcd90496482b4ea007d49e23f6b3a7fa6",
-      "public_path": "assets/media/event/adventurex-campus-sunset.jpg",
-      "public_sha256": "808a810d76b687ebd9ac044d354d2918e6c546d645afd480d9ad9357ed5e964a",
-      "bytes": 493257,
-      "caption": "AdventureX campus at sunset.",
-      "rights_basis": "RootScope team archive; public release directed by the project owner on 2026-08-12; likeness and trademark rights do not imply endorsement",
-      "transform": "EXIF removed; privacy crop; documented screen/label blur where applicable; max 2400x1800 JPEG"
-    },
-    {
-      "source_name": "1786530040445.jpg",
-      "source_sha256": "9ec4671d2c8d7f96cd8396c6ee7f11ad564a8e1b317665ca5d7bcdcf8cf68a8a",
-      "public_path": "assets/media/event/adventurex-campus-lakeside.jpg",
-      "public_sha256": "45b196c447d2dfee9c784c991aa1a523813fe61c344def8df13c65163abfd1a7",
-      "bytes": 790829,
-      "caption": "AdventureX campus lakeside.",
-      "rights_basis": "RootScope team archive; public release directed by the project owner on 2026-08-12; likeness and trademark rights do not imply endorsement",
-      "transform": "EXIF removed; privacy crop; documented screen/label blur where applicable; max 2400x1800 JPEG"
-    },
-    {
-      "source_name": "AdventureX2026_DRobotics_银奖第二名_团队合影.jpg",
-      "source_sha256": "48a47bcabd79c0c4c58a5b92dae72dc6aa4a3c09d9a3a24e083970bce3290742",
-      "public_path": "assets/media/award/team-award.jpg",
-      "public_sha256": "6b7b86825c8aa40950e0c4cfe2198e13a036406f2057c75657e36ac66d227e6f",
-      "bytes": 264005,
-      "caption": "RootScope team with the Silver Award display and two RDK X5 prizes.",
-      "rights_basis": "RootScope team archive; public release directed by the project owner on 2026-08-12; likeness and trademark rights do not imply endorsement",
-      "transform": "EXIF removed; privacy crop; documented screen/label blur where applicable; max 2400x1800 JPEG"
-    },
-    {
       "source_name": "mmexport1786529983379.mp4",
       "source_sha256": "1703b1c9946f3b3c9b04fdc3148df6754b6cf4e852536fdbcf45352c703de0e1",
       "public_path": "assets/media/demo/demo-overview.jpg",
@@ -215,46 +135,6 @@
       "caption": "README-native animated preview derived from the physical demonstration.",
       "rights_basis": "RootScope team archive; public release directed by the project owner on 2026-08-12; likeness and trademark rights do not imply endorsement",
       "transform": "preview from 24.0-31.5s; sampled at 5.0 fps; 280px maximum width; 48-color GIF; bottle and label preserved; audio absent; metadata removed"
-    },
-    {
-      "source_name": "E91D77AF4911C4D5.pdf",
-      "source_sha256": "3033157c78e79a8b5f348c0ed018d2077f07f4d4d5e2db7e2f9738961a4c7942",
-      "public_path": "assets/media/award/adventurex2026-drobotics-second-prize-certificate.pdf",
-      "public_sha256": "3033157c78e79a8b5f348c0ed018d2077f07f4d4d5e2db7e2f9738961a4c7942",
-      "bytes": 387524,
-      "caption": "AdventureX 2026 D-Robotics Give AI a Body track Second Prize certificate.",
-      "rights_basis": "Official AdventureX-issued certificate supplied by the project owner for public award-record display; no repository content licence is asserted",
-      "transform": "Original AdventureX-issued PDF copied byte-for-byte; name, QR code, signature identifier, seals and metadata preserved at project owner's direction"
-    },
-    {
-      "source_name": "E91D77AF4911C4D5.pdf",
-      "source_sha256": "3033157c78e79a8b5f348c0ed018d2077f07f4d4d5e2db7e2f9738961a4c7942",
-      "public_path": "assets/media/award/adventurex2026-drobotics-second-prize-certificate.png",
-      "public_sha256": "7ba6569a0d69870bb79c7060c35c9bc81e48aef772dbe18070cb278f107314f5",
-      "bytes": 523046,
-      "caption": "Full-page PNG preview of AdventureX 2026 D-Robotics Give AI a Body track Second Prize certificate.",
-      "rights_basis": "Official AdventureX-issued certificate supplied by the project owner for public award-record display; no repository content licence is asserted",
-      "transform": "Complete first page rendered from the original PDF at 150 dpi; no crop or redaction; name, QR code, signature identifier and seals preserved"
-    },
-    {
-      "source_name": "34C07182FE415424.pdf",
-      "source_sha256": "62cc14d51afed1f9805730cdc96a06891112450a28a71900c3741992e980a463",
-      "public_path": "assets/media/award/adventurex2026-superun-third-prize-certificate.pdf",
-      "public_sha256": "62cc14d51afed1f9805730cdc96a06891112450a28a71900c3741992e980a463",
-      "bytes": 381780,
-      "caption": "AdventureX 2026 superun.ai track Third Prize certificate.",
-      "rights_basis": "Official AdventureX-issued certificate supplied by the project owner for public award-record display; no repository content licence is asserted",
-      "transform": "Original AdventureX-issued PDF copied byte-for-byte; name, QR code, signature identifier, seals and metadata preserved at project owner's direction"
-    },
-    {
-      "source_name": "34C07182FE415424.pdf",
-      "source_sha256": "62cc14d51afed1f9805730cdc96a06891112450a28a71900c3741992e980a463",
-      "public_path": "assets/media/award/adventurex2026-superun-third-prize-certificate.png",
-      "public_sha256": "4e68478ef20314e428d5cd020b77231f9d5f29bedcda397974efb81cd671d242",
-      "bytes": 515615,
-      "caption": "Full-page PNG preview of AdventureX 2026 superun.ai track Third Prize certificate.",
-      "rights_basis": "Official AdventureX-issued certificate supplied by the project owner for public award-record display; no repository content licence is asserted",
-      "transform": "Complete first page rendered from the original PDF at 150 dpi; no crop or redaction; name, QR code, signature identifier and seals preserved"
     }
   ]
 }

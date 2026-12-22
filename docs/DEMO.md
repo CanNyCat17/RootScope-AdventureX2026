@@ -33,20 +33,8 @@
 |---|---|---|
 | [`assets/media/hero/rootscope-hero.jpg`](../assets/media/hero/rootscope-hero.jpg) | 最终装置整体 | 固定龙门、探针、水路与承载布局；可见轮式底盘只作承载 |
 | [`assets/media/demo/demo-overview.jpg`](../assets/media/demo/demo-overview.jpg) | 注水视频封面 | 原录像 27 秒处的真实出水画面；矿泉水接水瓶未打码 |
-| [`assets/media/award/adventurex2026-drobotics-second-prize-certificate.pdf`](../assets/media/award/adventurex2026-drobotics-second-prize-certificate.pdf) | 地瓜机器人「Give AI a Body」赛道二等奖电子奖状 | AdventureX 2026 原始单页 PDF；预览见下图 |
-| [`assets/media/award/adventurex2026-superun-third-prize-certificate.pdf`](../assets/media/award/adventurex2026-superun-third-prize-certificate.pdf) | superun.ai「不比代码，比谁离问题最近」赛道三等奖电子奖状 | AdventureX 2026 原始单页 PDF；预览见下图 |
-| [`assets/media/award/award-stage.jpg`](../assets/media/award/award-stage.jpg) | AdventureX D-Robotics 赛道舞台远景 | 赛事现场与赛道场景 |
-| [`assets/media/award/team-award.jpg`](../assets/media/award/team-award.jpg) | 团队获奖合影 | RootScope 团队的 AdventureX 2026 现场记录 |
 
-![D-Robotics track Second Prize certificate](../assets/media/award/adventurex2026-drobotics-second-prize-certificate.png)
-
-![superun.ai track Third Prize certificate](../assets/media/award/adventurex2026-superun-third-prize-certificate.png)
-
-![AdventureX track stage](../assets/media/award/award-stage.jpg)
-
-![RootScope team award](../assets/media/award/team-award.jpg)
-
-RootScope（参赛登记名“溯根”）获得 AdventureX 2026 D-Robotics「Give AI a Body」赛道二等奖（银奖 · 最终第 2 名）和 superun.ai「不比代码，比谁离问题最近」赛道三等奖。舞台与团队照片用于呈现赛事现场，技术结果与边界集中在 [`RESULTS_AND_BOUNDARIES.md`](RESULTS_AND_BOUNDARIES.md)。
+RootScope（参赛登记名“溯根”）获得 AdventureX 2026 D-Robotics「Give AI a Body」赛道二等奖（银奖 · 最终第 2 名）和 superun.ai「不比代码，比谁离问题最近」赛道三等奖。技术结果与边界集中在 [`RESULTS_AND_BOUNDARIES.md`](RESULTS_AND_BOUNDARIES.md)。
 
 ## 4. 两次完整草丛链
 

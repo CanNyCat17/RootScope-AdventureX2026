@@ -146,32 +146,10 @@ def test_awards_are_stated_naturally_without_gallery_screenshots() -> None:
     assert "同奖" not in readme
 
 
-def test_official_certificates_are_originals_with_full_page_previews() -> None:
-    manifest = json.loads(
-        (ROOT / "assets/media/ASSET_PROVENANCE.json").read_text(encoding="utf-8")
-    )
-    entries = {
-        entry["public_path"]: entry
-        for entry in manifest["assets"]
-        if "-certificate." in entry["public_path"]
-    }
-    expected = {
-        "assets/media/award/adventurex2026-drobotics-second-prize-certificate.pdf",
-        "assets/media/award/adventurex2026-drobotics-second-prize-certificate.png",
-        "assets/media/award/adventurex2026-superun-third-prize-certificate.pdf",
-        "assets/media/award/adventurex2026-superun-third-prize-certificate.png",
-    }
-    assert set(entries) == expected
-    for relative, entry in entries.items():
-        assert "no repository content licence is asserted" in entry["rights_basis"]
-        payload = (ROOT / relative).read_bytes()
-        if relative.endswith(".pdf"):
-            assert payload.startswith(b"%PDF-")
-            assert "byte-for-byte" in entry["transform"]
-            assert entry["public_sha256"] == entry["source_sha256"]
-        else:
-            assert payload.startswith(b"\x89PNG\r\n\x1a\n")
-            assert "no crop or redaction" in entry["transform"]
+def test_public_gallery_only_contains_technical_media() -> None:
+    media = ROOT / "assets/media"
+    assert not (media / "award").exists()
+    assert not (media / "event").exists()
 
 
 def test_demo_bottle_is_preserved_in_all_video_derivatives() -> None:

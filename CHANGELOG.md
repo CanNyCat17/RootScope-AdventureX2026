@@ -9,14 +9,9 @@ All notable changes to the public RootScope release are documented here. The for
 - Community-reviewed reproduction reports and portability fixes.
 - Documentation corrections that preserve the frozen competition facts.
 
-## [1.0.7] - 2026-08-24
+## [1.0.8]
 
-### Added
-
-- Publish the original AdventureX 2026 electronic certificates for the
-  D-Robotics Track Second Prize and superun.ai Track Third Prize.
-- Add full-page PNG previews to the README and media guide, with SHA-256-bound
-  provenance and a specific third-party rights boundary.
+- Keep the AdventureX awards in text and limit media to hardware and technical demonstrations.
 
 ## [1.0.6] - 2026-08-24
 

@@ -14,8 +14,6 @@ import csv
 import hashlib
 import json
 import os
-import shutil
-import subprocess
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -37,7 +35,6 @@ def required_directory(variable: str) -> Path:
 
 
 DOWNLOADS = required_directory("ROOTSCOPE_MEDIA_SOURCE")
-PRIVATE_ARCHIVE = required_directory("ROOTSCOPE_PRIVATE_ARCHIVE")
 OUT = REPO / "assets" / "media"
 PUBLIC_RIGHTS_BASIS = (
     "RootScope team archive; public release directed by the project owner on "
@@ -54,36 +51,6 @@ class Photo:
     transform: str = "EXIF removed; privacy crop; documented screen/label blur where applicable; max 2400x1800 JPEG"
 
 
-@dataclass(frozen=True)
-class Certificate:
-    source: Path
-    public_pdf: str
-    public_preview: str
-    caption: str
-
-
-CERTIFICATE_RIGHTS_BASIS = (
-    "Official AdventureX-issued certificate supplied by the project owner for "
-    "public award-record display; no repository content licence is asserted"
-)
-
-
-CERTIFICATES = (
-    Certificate(
-        DOWNLOADS / "E91D77AF4911C4D5.pdf",
-        "award/adventurex2026-drobotics-second-prize-certificate.pdf",
-        "award/adventurex2026-drobotics-second-prize-certificate.png",
-        "AdventureX 2026 D-Robotics Give AI a Body track Second Prize certificate.",
-    ),
-    Certificate(
-        DOWNLOADS / "34C07182FE415424.pdf",
-        "award/adventurex2026-superun-third-prize-certificate.pdf",
-        "award/adventurex2026-superun-third-prize-certificate.png",
-        "AdventureX 2026 superun.ai track Third Prize certificate.",
-    ),
-)
-
-
 PHOTOS = (
     Photo(DOWNLOADS / "mmexport1786529980151.jpg", "hero/rootscope-hero.jpg", "RootScope fixed irrigation chamber; wheeled chassis used only as a carrier.", (0.00, 0.00, 0.88, 1.00)),
     Photo(DOWNLOADS / "mmexport1786529978786.jpg", "hardware/rootscope-rig-top-view.jpg", "Top view of the reservoir, wiring, controller and gantry.", (0.00, 0.02, 0.96, 0.96)),
@@ -92,14 +59,6 @@ PHOTOS = (
     Photo(DOWNLOADS / "mmexport1786529973431.jpg", "hardware/stm32-control-stack.jpg", "STM32F103 control and power stack.", (0.03, 0.02, 0.97, 0.94)),
     Photo(DOWNLOADS / "mmexport1786529971968.jpg", "demo/dual-evidence-grass-clump.jpg", "Controlled-card dual-evidence decision: CNN plus geometric matching.", (0.00, 0.10, 1.00, 1.00)),
     Photo(DOWNLOADS / "mmexport1786529981697.jpg", "hardware/rack-pinion-probe-gantry.jpg", "Rack-and-pinion probe and water-line gantry.", (0.03, 0.01, 0.97, 0.94)),
-    Photo(DOWNLOADS / "1786530040465.jpg", "event/hackathon-workbench-night.jpg", "Night-time development at AdventureX.", (0.00, 0.00, 1.00, 0.75), ((0.74, 0.45, 1.00, 0.93),)),
-    Photo(DOWNLOADS / "1786530040478.jpg", "event/adventurex-venue-entrance.jpg", "AdventureX venue entrance.", (0.00, 0.00, 1.00, 0.75)),
-    Photo(DOWNLOADS / "1786530040496.jpg", "event/adventurex-campus-banners.jpg", "AdventureX 2026 event banners.", (0.00, 0.00, 1.00, 0.75)),
-    Photo(DOWNLOADS / "1786530040522.jpg", "event/team-building-at-hackathon.jpg", "RootScope team building the system during the hackathon.", (0.00, 0.00, 1.00, 0.70), ((0.00, 0.48, 0.72, 0.92),)),
-    Photo(DOWNLOADS / "1786530040395.jpg", "award/award-stage.jpg", "D-Robotics Give AI a Body track award ceremony; context image only.", (0.00, 0.00, 1.00, 0.72)),
-    Photo(DOWNLOADS / "1786530040428.jpg", "event/adventurex-campus-sunset.jpg", "AdventureX campus at sunset.", (0.00, 0.00, 1.00, 0.75)),
-    Photo(DOWNLOADS / "1786530040445.jpg", "event/adventurex-campus-lakeside.jpg", "AdventureX campus lakeside.", (0.00, 0.00, 1.00, 0.75)),
-    Photo(PRIVATE_ARCHIVE / "evidence" / "award" / "AdventureX2026_DRobotics_银奖第二名_团队合影.jpg", "award/team-award.jpg", "RootScope team with the Silver Award display and two RDK X5 prizes."),
 )
 
 
@@ -138,68 +97,6 @@ def process_photo(item: Photo) -> dict[str, str | int]:
         "rights_basis": item.rights_basis,
         "transform": item.transform,
     }
-
-
-def process_certificate(item: Certificate) -> list[dict[str, str | int]]:
-    """Copy an issued PDF byte-for-byte and render its complete first page."""
-
-    if not item.source.is_file():
-        raise RuntimeError(f"Certificate source is missing: {item.source}")
-    pdftoppm = shutil.which("pdftoppm")
-    if not pdftoppm:
-        raise RuntimeError("pdftoppm is required to render certificate previews")
-
-    pdf_target = OUT / item.public_pdf
-    preview_target = OUT / item.public_preview
-    pdf_target.parent.mkdir(parents=True, exist_ok=True)
-    shutil.copyfile(item.source, pdf_target)
-    preview_prefix = preview_target.with_suffix("")
-    subprocess.run(
-        [
-            pdftoppm,
-            "-f",
-            "1",
-            "-l",
-            "1",
-            "-singlefile",
-            "-png",
-            "-r",
-            "150",
-            str(item.source),
-            str(preview_prefix),
-        ],
-        check=True,
-    )
-
-    source_digest = sha256(item.source)
-    return [
-        {
-            "source_name": item.source.name,
-            "source_sha256": source_digest,
-            "public_path": pdf_target.relative_to(REPO).as_posix(),
-            "public_sha256": sha256(pdf_target),
-            "bytes": pdf_target.stat().st_size,
-            "caption": item.caption,
-            "rights_basis": CERTIFICATE_RIGHTS_BASIS,
-            "transform": (
-                "Original AdventureX-issued PDF copied byte-for-byte; name, QR code, "
-                "signature identifier, seals and metadata preserved at project owner's direction"
-            ),
-        },
-        {
-            "source_name": item.source.name,
-            "source_sha256": source_digest,
-            "public_path": preview_target.relative_to(REPO).as_posix(),
-            "public_sha256": sha256(preview_target),
-            "bytes": preview_target.stat().st_size,
-            "caption": f"Full-page PNG preview of {item.caption}",
-            "rights_basis": CERTIFICATE_RIGHTS_BASIS,
-            "transform": (
-                "Complete first page rendered from the original PDF at 150 dpi; no crop or "
-                "redaction; name, QR code, signature identifier and seals preserved"
-            ),
-        },
-    ]
 
 
 def write_video(source: Path, public: str, start: float, end: float) -> dict[str, str | int | float]:
@@ -327,8 +224,6 @@ def make_gif_preview(
 
 def main() -> None:
     records: list[dict[str, str | int | float]] = [process_photo(item) for item in PHOTOS]
-    for certificate in CERTIFICATES:
-        records.extend(process_certificate(certificate))
     video = DOWNLOADS / "mmexport1786529983379.mp4"
     records.extend(
         [
